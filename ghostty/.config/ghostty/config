@@ -23,3 +23,6 @@ background-opacity = 0.85
 background-blur = true
 clipboard-paste-protection = false
 keybind = shift+enter=text:\x1b\r
+keybind = cmd+p=text:\x1b[112;7u
+keybind = cmd+j=text:\x1b[113;7u
+keybind = cmd+r=text:\x1b[114;7u

@@ -82,3 +82,9 @@ path_add "$HOME/.local/bin"
 # pipx binaries
 path_add "$HOME/.local/pipx/bin"
 . "$HOME/export-esp.sh"
+
+# Ghostty sends cmd+p/j/r as ctrl+alt+p/q/r (CSI u) for herdr; outside herdr
+# they do nothing.
+bindkey -s '^[[112;7u' ''
+bindkey -s '^[[113;7u' ''
+bindkey -s '^[[114;7u' ''
