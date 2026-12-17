@@ -1,18 +1,15 @@
-tap "anomalyco/tap", trusted: true
+tap "antoniorodr/memo"
 tap "homebrew-ffmpeg/ffmpeg", trusted: true
-tap "oven-sh/bun", trusted: true
+tap "kamillobinski/thock"
 tap "rustmailapp/rustmail", trusted: true
+tap "stablyai/orca"
 tap "xsmyile/sissy"
 # Static analysis and lint tool, for (ba)sh scripts
 brew "shellcheck"
 # Static checker for GitHub Actions workflow files
 brew "actionlint"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Asynchronous DNS library
 brew "c-ares"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.14"
 # Arduino command-line interface
 brew "arduino-cli"
 # Tool for generating GNU Standards-compliant Makefiles
@@ -21,8 +18,8 @@ brew "automake"
 brew "bash"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
-# CLI tool for analyzing Claude Code usage from local JSONL files
-brew "ccusage"
+# Incredibly fast JavaScript runtime, bundler, test runner, and package manager
+brew "bun"
 # Implementation of the Unicode BiDi algorithm
 brew "fribidi"
 # OpenType text shaping engine
@@ -33,8 +30,6 @@ brew "chafa"
 brew "clang-format"
 # Statistics utility to count lines of code
 brew "cloc"
-# CLI tool for Cloudflare Workers
-brew "cloudflare-wrangler"
 # Cross-platform make
 brew "cmake"
 # Dependency manager for Cocoa projects
@@ -51,8 +46,6 @@ brew "fzf"
 brew "pkgconf"
 # GitHub command-line tool
 brew "gh"
-# Glorious Glasgow Haskell Compilation System
-brew "ghc"
 # Distributed revision control system
 brew "git"
 # C library of Git core methods that is re-entrant and linkable
@@ -61,12 +54,16 @@ brew "libgit2"
 brew "git-delta"
 # Quickly rewrite git repository history
 brew "git-filter-repo"
+# Git extension for versioning large files
+brew "git-lfs"
 # Open-source GitLab command-line tool
 brew "glab"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
 # Converts markdown into roff (man pages)
 brew "go-md2man"
+# Agent multiplexer that lives in your terminal
+brew "herdr"
 # Improved top (interactive process viewer)
 brew "htop"
 # Create and extract MS Windows icons and cursors
@@ -95,8 +92,18 @@ brew "neovim"
 brew "nmap"
 # Create, run, and share large language models (LLMs)
 brew "ollama", restart_service: :changed
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# AI coding agent, built for the terminal
+brew "opencode"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # SSL/TLS VPN implementing OSI layer 2 or 3 secure network extension
 brew "openvpn"
+# Identify unused code in Swift projects
+brew "periphery"
+# Open-source vector similarity search for Postgres
+brew "pgvector"
 # General-purpose scripting language
 brew "php"
 # Execute binaries from Python packages in isolated environments
@@ -113,16 +120,12 @@ brew "potrace"
 brew "pstree"
 # Easily download, build, install, upgrade, and uninstall Python packages
 brew "python-setuptools"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.14"
 # Persistent key-value database, with built-in net interface
 brew "redis", restart_service: :changed
 # SVG rendering tool and library
 brew "resvg"
-# Search tool like grep and The Silver Searcher
-brew "ripgrep"
-# Safe, concurrent, practical language
-brew "rust"
-# Command-line utility to interact with Sentry
-brew "sentry-cli"
 # Proxy server that works as a poor man's VPN
 brew "sshuttle"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
@@ -131,6 +134,8 @@ brew "stow"
 brew "stripe-cli"
 # Opinionated Lua code formatter
 brew "stylua"
+# Convert SVG into PDF, PNG, JPEG or SF Symbol
+brew "swiftdraw"
 # Tool to enforce Swift style and conventions
 brew "swiftlint"
 # User interface to the TELNET protocol
@@ -151,20 +156,20 @@ brew "vim"
 brew "websocat"
 # Internet file retriever
 brew "wget"
+# CLI tool for Cloudflare Workers
+brew "wrangler"
 # Generate your Xcode project from a spec file and your folder structure
 brew "xcodegen"
 # Flexible and fast Zsh plugin manager
 brew "zinit"
 # UNIX shell (command interpreter)
 brew "zsh"
-# The AI coding agent built for the terminal.
-brew "anomalyco/tap/opencode"
+# CLI app to manage your Apple Notes and Apple reminders
+brew "antoniorodr/memo/memo", trusted: true
 # Play, record, convert, and stream audio and video
 brew "homebrew-ffmpeg/ffmpeg/ffmpeg", args: ["with-opencore-amr"]
-# Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
-brew "oven-sh/bun/bun"
 # Self-hosted SMTP mail catcher with web UI, REST API, and CI assertions
-brew "rustmailapp/rustmail/rustmail"
+brew "rustmailapp/rustmail/rustmail", trusted: true
 # Image editing and design software
 cask "affinity"
 # Allows connection to a computer remotely
@@ -173,38 +178,25 @@ cask "anydesk"
 cask "basictex"
 # 3D creation suite
 cask "blender"
-# OpenAI's official ChatGPT desktop app
-cask "chatgpt"
 # Anthropic's official Claude AI desktop app
 cask "claude"
+# Ghostty-based terminal with vertical tabs and notifications for AI coding agents
+cask "cmux"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
-# Download and manage your addons and mods
-cask "curseforge"
-# Reverse engineering platform powered by Rizin
-cask "cutter"
 # Server and cloud storage browser
 cask "cyberduck"
-# Browser for SQLite databases
-cask "db-browser-for-sqlite"
 # Voice and text chat software
 cask "discord"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
-# Utility that prevents the system from going to sleep
-cask "domzilla-caffeine"
-# Matrix collaboration client
-cask "element"
-# Launcher for *Epic Games* games
-cask "epic-games"
 # Email client
 cask "fastmail"
-# Collaborative team software
-cask "figma"
 # Web browser
 cask "firefox"
 # UI toolkit for building applications for mobile, web and desktop
 cask "flutter"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -220,8 +212,6 @@ cask "icon-composer"
 cask "kicad"
 # Free cross-platform office suite, fresh version
 cask "libreoffice"
-# Hosted VPN service that lets you securely extend LAN-like networks
-cask "logmein-hamachi"
 # Provides updates to various Microsoft products
 cask "microsoft-auto-update"
 # Meet, chat, call, and collaborate in just one place
@@ -230,53 +220,55 @@ cask "microsoft-teams"
 cask "minecraft"
 # Reverse proxy, secure introspectable tunnels to localhost
 cask "ngrok"
-# Handy utility to manage and customize the notch area
 cask "notchnook"
 # Cloud storage client
 cask "onedrive"
 # Client program for the OpenVPN Access Server
 cask "openvpn-connect"
-# Web browser
-cask "opera"
-# Remote desktop
-cask "parsec"
-# Administration and development platform for PostgreSQL
-cask "pgadmin4"
+# IDE for orchestrating AI coding agents across terminals and worktrees
+cask "stablyai/orca/orca", trusted: true
 # Imaging utility to install operating systems to a microSD card
 cask "raspberry-pi-imager"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
-# Tool to reverse the direction of scrolling
-cask "scroll-reverser"
+# Command-line utility to interact with Sentry
+cask "sentry-cli"
 # Tool that provides consistent, highly configurable symbols for apps
 cask "sf-symbols"
-# Menubar token usage mascot for Claude Code and Codex
+# Menu bar companion for developers: agent limits and spend, system health, git
 cask "xsmyile/sissy/sissy", trusted: true
 # Video game digital distribution service
 cask "steam"
+# Minimal GUI for AI code agents
+cask "t3-code@nightly"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
-# Remote access and connectivity software focused on security
-cask "teamviewer"
+# Screenshot and screen recording manager
+cask "tendedero"
+# Thock your mac keyboard
+cask "kamillobinski/thock/thock", trusted: true
 # Web browser focusing on security
 cask "tor-browser"
 # Open-source code editor
 cask "visual-studio-code"
+# Menu bar toolkit with keep-awake, system monitor and volume mixer
+cask "vorssaint"
+# Voice-to-text dictation with AI-powered auto-editing
+cask "wispr-flow"
 mas "Bitwarden", id: 1352778147
+mas "Blackbird", id: 0
 mas "CleanMyKeyboard", id: 6468120888
 mas "Developer", id: 640199958
 mas "Keepa - Price Tracker", id: 1533805339
-mas "Keynote", id: 361285480
 mas "Kindle", id: 302584613
 mas "Microsoft Excel", id: 462058435
 mas "Microsoft Outlook", id: 985367838
-mas "Microsoft PowerPoint", id: 462062816
 mas "Microsoft Word", id: 462054704
 mas "NordVPN", id: 905953485
 mas "Numbers", id: 361304891
 mas "Pages", id: 361309726
 mas "Pixelmator Pro", id: 6746662575
+mas "TestFlight", id: 899247664
 mas "uBlock Origin Lite", id: 6745342698
 mas "WhatsApp", id: 310633997
-mas "Windows App", id: 1295203466
 mas "Xcode", id: 497799835
