@@ -18,7 +18,9 @@ cp -i .env.example .env
 openssl rand -hex 32
 ```
 
-Set `SEARXNG_SECRET` in `.env` to the generated value, then run `./update.sh`.
+Set `SEARXNG_SECRET` in `.env` to the generated value and `SEARXNG_CONTACT_URL` to a
+contact (the openstreetmap engine refuses to load without one), then
+run `./update.sh`.
 The default address is <http://localhost:8080>. Change the host and port in `.env`
 as needed; the default host only allows connections from this machine.
 
@@ -39,6 +41,8 @@ cd ~/docker/searxng
 ```
 
 Remove `SEARXNG_VERSION` from the reused `.env` if present; it is no longer used.
+Add `SEARXNG_CONTACT_URL` to it if missing, or the openstreetmap engine stays
+unloaded while the health check still passes.
 The Compose project name and volume names match the existing setup, so Docker
 reuses its named volumes. Recreating the service also refreshes its configuration
 mount after the directory move. Keep the backup until the service works.
@@ -57,7 +61,8 @@ does not update running containers automatically. Old images are left available
 for troubleshooting; clean them up manually when desired.
 
 Edit `core-config/settings.yml` to change preferences, then run
-`docker compose restart core` to reload them. Files under `~/docker/searxng`
+`docker compose restart core` to reload them. Changes to `.env` need the container
+recreated instead: `docker compose up -d --wait core`. Files under `~/docker/searxng`
 are linked to this package by Stow. `.env` and `*.bak*` are ignored by Git;
 cache and Valkey data live in Docker named volumes.
 
