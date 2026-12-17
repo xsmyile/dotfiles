@@ -25,6 +25,16 @@ outgoing:
   enable_http2: true
 
 engines:
+  - name: duckduckgo
+    disabled: true
+  - name: torch
+    inactive: true
+  - name: ahmia
+    inactive: true
+  - name: wikidata
+    inactive: true
+  - name: brave
+    disabled: false
   - name: bing images
     enable_http3: false
   - name: bing news
